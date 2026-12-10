@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yu Wei's engineering portfolio at XJTLU, documenting work in network protocols, distributed data processing and reproducible machine learning.">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Yu Wei | Systems Engineering Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#about">
+        <img src="favicon.svg" width="34" height="34" alt="">
+        <span class="brand-name">Yu Wei</span>
+        <span class="brand-affiliation">XJTLU · AIAT</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="menu-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.5h13m-13 4.5h13m-13 4.5h13"/></svg>
+        <svg class="close-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg>
+        Menu
+      </button>
+      <nav id="site-nav" class="primary-nav" aria-label="Primary">
+        <a class="is-active" href="#about" aria-current="location">About</a>
+        <a href="#projects">Engineering Work</a>
+        <a href="#stack">Technical Stack</a>
+        <a href="#deployment">Protocol Profile</a>
+        <a class="nav-github" href="https://github.com/suiyisuixing">GitHub
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10.5 4h5.5v5.5m0-5.5-8 8m5.5-1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1h4"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="about" class="hero" aria-labelledby="hero-title" tabindex="-1">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="affiliation">
+            Xi’an Jiaotong-Liverpool University
+            <span>Academy of Artificial Intelligence and Advanced Technology</span>
+          </p>
+          <h1 id="hero-title">Yu Wei</h1>
+          <p class="hero-lead">Studying networked systems, distributed data processing, and reproducible machine learning.</p>
+          <p class="hero-description">I’m an undergraduate at XJTLU Entrepreneur College (Taicang). I measure how network and data systems behave, from packet framing and Anycast routing to MapReduce and Spark.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Engineering Work
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.5v12m-4-4 4 4 4-4"/></svg>
+            </a>
+            <a class="button button-secondary" href="https://github.com/suiyisuixing">GitHub Profile
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10.5 4h5.5v5.5m0-5.5-8 8m5.5-1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1h4"/></svg>
+            </a>
+            <a class="source-link" href="https://github.com/suiyisuixing/suiyisuixing.github.io/tree/main/csi205">Source Repo
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10.5 4h5.5v5.5m0-5.5-8 8m5.5-1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1h4"/></svg>
+            </a>
+          </div>
+          <dl class="profile">
+            <div><dt>Institution</dt><dd>XJTLU (Taicang)</dd></div>
+            <div><dt>Core focus</dt><dd>Networks &amp; distributed systems</dd></div>
+            <div><dt>Primary stack</dt><dd>Python, POSIX sockets,<br class="stack-break"> Spark, Wireshark</dd></div>
+          </dl>
+        </div>
+
+        <section class="dossier" aria-labelledby="dossier-title">
+          <header class="dossier-header">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 3 7 3.8-7 3.8L3 6.8 10 3Zm-7 7 7 3.8 7-3.8m-14 3.5 7 3.8 7-3.8"/></svg>
+            <h2 id="dossier-title">Systems &amp; Deployment Dossier</h2>
+          </header>
+          <div class="dossier-tabs" role="tablist" aria-label="Dossier views" hidden>
+            <button id="scope-tab" type="button" role="tab" aria-selected="true" aria-controls="scope-panel">Architecture &amp; Scope</button>
+            <button id="telemetry-tab" type="button" role="tab" aria-selected="false" aria-controls="telemetry-panel" tabindex="-1">Live Site Telemetry</button>
+          </div>
+          <div id="scope-panel" class="dossier-panel" role="tabpanel" aria-labelledby="scope-tab" tabindex="0">
+            <dl class="scope-list">
+              <div><dt>L2–L7 network transport</dt><dd>TCP/UDP framing, DNS resolution, ICMP path tracing, TLS 1.3 and HTTP/2</dd></div>
+              <div><dt>Distributed compute</dt><dd>Python MapReduce, Hadoop 3.5.0 Streaming and PySpark 3.5.7 RDDs</dd></div>
+              <div><dt>Applied machine learning</dt><dd>Training-only feature fitting and held-out evaluation with PySpark MLlib</dd></div>
+            </dl>
+            <figure class="protocol-diagram">
+              <figcaption>Protocol layers examined</figcaption>
+              <ol>
+                <li><span>Application</span><code>HTTP/2, VS01</code></li>
+                <li><span>Security</span><code>TLS 1.3</code></li>
+                <li><span>Transport</span><code>TCP / UDP</code></li>
+                <li><span>Network &amp; link</span><code>IPv4, ICMP, Ethernet II</code></li>
+              </ol>
+            </figure>
+          </div>
+          <div id="telemetry-panel" class="dossier-panel" role="tabpanel" aria-labelledby="telemetry-tab" tabindex="0" hidden>
+            <dl class="telemetry-list">
+              <div><dt>Repository</dt><dd><a href="https://github.com/suiyisuixing/suiyisuixing.github.io/tree/main/csi205">suiyisuixing/suiyisuixing.github.io</a><br><code>csi205/</code> on <code>main</code></dd></div>
+              <div><dt>Edge network</dt><dd>Fastly Anycast<br><code>185.199.108.0/22</code></dd></div>
+              <div><dt>Observed delivery</dt><dd>HTTPS enforced<br><code>TLS 1.3 · HTTP/2</code></dd></div>
+              <div><dt>Frontend</dt><dd>Semantic HTML, CSS and JavaScript<br>Five files, zero external dependencies</dd></div>
+            </dl>
+            <a class="source-link" href="#deployment">View protocol profile
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.5v12m-4-4 4 4 4-4"/></svg>
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="projects" class="work section-band" aria-labelledby="work-title" tabindex="-1">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="work-title">Selected Systems &amp; Coursework Engineering</h2>
+          <p>Coursework for CSI205TC, Networking and Distributed Computing.</p>
+        </div>
+        <div class="work-controls" hidden>
+          <div class="filters" role="group" aria-label="Filter engineering work">
+            <button type="button" data-filter="all" aria-pressed="true">All <span class="filter-count" aria-hidden="true"></span></button>
+            <button type="button" data-filter="networking" aria-pressed="false">Networking <span class="filter-count" aria-hidden="true"></span></button>
+            <button type="button" data-filter="distributed" aria-pressed="false">Distributed Systems <span class="filter-count" aria-hidden="true"></span></button>
+            <button type="button" data-filter="ml" aria-pressed="false">Machine Learning <span class="filter-count" aria-hidden="true"></span></button>
+          </div>
+          <p id="project-count" class="project-count" role="status"></p>
+        </div>
+
+        <div class="projects-list">
+          <article class="project" data-category="networking">
+            <div>
+              <p class="project-category">Networking</p>
+              <h3>Binary-framed TCP &amp; UDP video streaming</h3>
+              <p>A <code>29 B</code> big-endian <code>VS01</code> header defines <code>INFO</code>, <code>FRAME</code> and <code>END</code> messages. TCP uses <code>recv_exact</code> to read complete records. UDP reassembles out-of-order chunks and verifies frames with CRC32.</p>
+            </div>
+            <div class="project-spec">
+              <dl>
+                <div><dt>UDP datagram</dt><dd><code>1,200 B</code> total, including header</dd></div>
+                <div><dt>Reassembly</dt><dd><code>0.75 s</code> idle expiry, <code>0.25 s</code> end grace</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Methods and checks"><li>Python sockets</li><li>OpenCV</li><li>Wireshark (lo0)</li><li>25 unit tests</li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-category="networking">
+            <div>
+              <p class="project-category">Networking</p>
+              <h3>Physical Wi-Fi and virtual-tunnel protocol analysis</h3>
+              <p>Compared <code>en0</code> and <code>utun5</code> using <code>dumpcap</code> and <code>tshark</code>. The captures and client logs show upstream DNS, ICMP path discovery, TCP MSS negotiation, an HTTP <code>301</code> redirect, and TLS 1.3 with HTTP/2.</p>
+            </div>
+            <div class="project-spec">
+              <dl>
+                <div><dt>Residential session</dt><dd>79 retained Ethernet II frames</dd></div>
+                <div><dt>Anycast routes</dt><dd>25 hops to SJC, 15 to NRT</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Methods and checks"><li>DNS (UDP/53)</li><li>ICMP traceroute</li><li>TShark</li><li>14 unit tests</li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-category="distributed">
+            <div>
+              <p class="project-category">Distributed Systems</p>
+              <h3>Hadoop Streaming and PySpark RDD word-count benchmark</h3>
+              <p>Compared Hadoop 3.5.0 and PySpark 3.5.7 on one machine at matched parallelism of two. Measured fresh-process wall time at <code>1×</code>, <code>10×</code> and <code>100×</code>, with separate SparkContext startup and warm cached RDD timings.</p>
+            </div>
+            <div class="project-spec">
+              <dl>
+                <div><dt>Largest input</dt><dd>2,742,700 tokens</dd></div>
+                <div><dt>Hadoop combiner</dt><dd>99.81% fewer emitted records at 100×</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Methods and checks"><li>Hadoop Streaming</li><li>PySpark RDD</li><li>Shuffle analysis</li><li>11 unit tests</li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-category="distributed">
+            <div>
+              <p class="project-category">Distributed Systems</p>
+              <h3>Standard-library Map–Shuffle–Reduce word counter</h3>
+              <p>Built separate map, shuffle and per-key reduce stages in Python 3.11. Tokenisation uses Unicode <code>casefold()</code>, and the analysis documents contraction splitting and the memory cost of grouping values by key.</p>
+            </div>
+            <div class="project-spec">
+              <dl>
+                <div><dt>Token rule</dt><dd><code>[^\W\d_]+</code> with Unicode case folding</dd></div>
+                <div><dt>Memory bounds</dt><dd><code>O(N)</code> grouping, <code>O(V)</code> counts</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Methods and checks"><li>Python standard library</li><li>Complexity analysis</li><li>13 unit tests</li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-category="ml">
+            <div>
+              <p class="project-category">Machine Learning</p>
+              <h3>PySpark MLlib term-deposit classification</h3>
+              <p>Removed post-call <code>duration</code> and decomposed the <code>pdays = -1</code> sentinel. Fitted the pipeline on training data, tuned logistic regression on validation data, and compared it with a random forest on a held-out test split.</p>
+            </div>
+            <div class="project-spec">
+              <dl>
+                <div><dt>UCI Bank Marketing</dt><dd>45,211 records</dd></div>
+                <div><dt>Model evaluation</dt><dd>ROC-AUC, PR-AUC and cutoff selection</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Methods and checks"><li>PySpark MLlib</li><li>Leakage control</li><li>12 unit tests</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="stack section-band" aria-labelledby="stack-title" tabindex="-1">
+      <div class="shell stack-layout">
+        <div class="section-heading">
+          <h2 id="stack-title">Technical Stack</h2>
+        </div>
+        <dl class="stack-matrix">
+          <div><dt>Networking &amp; protocol analysis</dt><dd>TCP and UDP sockets, binary framing, DNS and Anycast routing, ICMP path discovery, and HTTP/1.1, HTTP/2 and TLS 1.3 inspection in Wireshark, TShark and dumpcap.</dd></div>
+          <div><dt>Distributed systems &amp; data pipelines</dt><dd>Hadoop 3.5.0 Streaming, Spark 3.5.7 RDDs, DataFrames and MLlib pipelines, with partition caching and cold versus warm benchmarks.</dd></div>
+          <div><dt>Software engineering &amp; reproducibility</dt><dd>Python 3.11, automated <code>unittest</code> suites, SHA-256 manifests, overwrite protection and a dependency-free HTML, CSS and JavaScript frontend.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="deployment" class="deployment section-band" aria-labelledby="deployment-title" tabindex="-1">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="deployment-title">Protocol Profile</h2>
+          <p>The original site at the domain root was the target for the coursework’s DNS, ICMP, HTTP and TLS measurements. This redesign is published under <code>/csi205/</code>.</p>
+        </div>
+        <dl class="deployment-grid">
+          <div><dt>Host</dt><dd><a href="https://suiyisuixing.github.io/csi205/">suiyisuixing.github.io/<wbr>csi205/</a><br>Fastly Anycast</dd></div>
+          <div><dt>Publish source</dt><dd><code>csi205/</code> on <code>main</code><br><code>.nojekyll</code> static delivery</dd></div>
+          <div><dt>HTTPS</dt><dd>Enforced with HSTS<br><code>TLS 1.3 · HTTP/2</code> observed</dd></div>
+          <div><dt>Interface</dt><dd>Five static files<br>Semantic landmarks and keyboard navigation</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© 2026 Yu Wei · Xi’an Jiaotong-Liverpool University</p>
+      <nav aria-label="Footer">
+        <a href="https://github.com/suiyisuixing">GitHub (@suiyisuixing)</a>
+        <a href="https://github.com/suiyisuixing/suiyisuixing.github.io/tree/main/csi205">Repository</a>
+        <a href="#about">Back to top
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16.5v-12m-4 4 4-4 4 4"/></svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
