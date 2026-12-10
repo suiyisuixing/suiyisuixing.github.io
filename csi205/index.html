@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yu Wei's engineering portfolio at XJTLU, documenting work in network protocols, distributed data processing and reproducible machine learning.">
-  <meta name="theme-color" content="#f8fafc">
+  <meta name="theme-color" content="#fafafa">
   <title>Yu Wei | Systems Engineering Portfolio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -33,6 +33,10 @@
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10.5 4h5.5v5.5m0-5.5-8 8m5.5-1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1h4"/></svg>
         </a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Use dark theme" hidden>
+        <svg class="theme-moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.9 12.2A7.2 7.2 0 0 1 7.8 3.1a7.2 7.2 0 1 0 9.1 9.1Z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.4"/><path d="M10 2v2m0 12v2m8-8h-2M4 10H2m13.7-5.7-1.4 1.4m-8.6 8.6-1.4 1.4m11.4 0-1.4-1.4M5.7 5.7 4.3 4.3"/></svg>
+      </button>
     </div>
   </header>
 
@@ -67,8 +71,11 @@
 
         <section class="dossier" aria-labelledby="dossier-title">
           <header class="dossier-header">
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 3 7 3.8-7 3.8L3 6.8 10 3Zm-7 7 7 3.8 7-3.8m-14 3.5 7 3.8 7-3.8"/></svg>
-            <h2 id="dossier-title">Systems &amp; Deployment Dossier</h2>
+            <div class="dossier-heading">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m10 3 7 3.8-7 3.8L3 6.8 10 3Zm-7 7 7 3.8 7-3.8m-14 3.5 7 3.8 7-3.8"/></svg>
+              <h2 id="dossier-title">Systems &amp; Deployment Dossier</h2>
+            </div>
+            <span class="protocol-badge">TLS 1.3 · h2</span>
           </header>
           <div class="dossier-tabs" role="tablist" aria-label="Dossier views" hidden>
             <button id="scope-tab" type="button" role="tab" aria-selected="true" aria-controls="scope-panel">Architecture &amp; Scope</button>

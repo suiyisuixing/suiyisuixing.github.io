@@ -1,5 +1,42 @@
 'use strict';
 
+const themeRoot = document.documentElement;
+const themeToggle = document.querySelector('.theme-toggle');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+const darkPreference = window.matchMedia('(prefers-color-scheme: dark)');
+
+try {
+  const savedTheme = localStorage.getItem('color-theme');
+  if (savedTheme === 'light' || savedTheme === 'dark') themeRoot.dataset.theme = savedTheme;
+} catch {
+  // The selector can still apply a theme for this page when storage is unavailable.
+}
+
+function currentTheme() {
+  return themeRoot.dataset.theme || (darkPreference.matches ? 'dark' : 'light');
+}
+
+function updateThemeControl() {
+  const theme = currentTheme();
+  themeToggle.dataset.currentTheme = theme;
+  themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Use light theme' : 'Use dark theme');
+  themeColor.setAttribute('content', theme === 'dark' ? '#0a0a0c' : '#fafafa');
+}
+
+themeToggle.addEventListener('click', () => {
+  const next = currentTheme() === 'dark' ? 'light' : 'dark';
+  themeRoot.dataset.theme = next;
+  try {
+    localStorage.setItem('color-theme', next);
+  } catch {
+    // The current page still uses the theme just selected.
+  }
+  updateThemeControl();
+});
+darkPreference.addEventListener('change', updateThemeControl);
+updateThemeControl();
+themeToggle.hidden = false;
+
 const header = document.querySelector('.site-header');
 const nav = document.querySelector('#site-nav');
 const navToggle = document.querySelector('.nav-toggle');
