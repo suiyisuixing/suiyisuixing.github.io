@@ -95,8 +95,11 @@ function updateScrollSpy() {
   for (const section of sections) {
     if (section.getBoundingClientRect().top <= activationLine) active = section;
   }
-  if (window.scrollY > 0 && footer.getBoundingClientRect().bottom <= window.innerHeight + 1) {
-    active = sections[sections.length - 1];
+  if (footer.getBoundingClientRect().bottom <= window.innerHeight + 1) {
+    // Several fragment links can share the same scroll position on tall screens.
+    const target = sections.find(section => '#' + section.id === location.hash);
+    if (target && target.getBoundingClientRect().top >= header.offsetHeight) active = target;
+    else if (window.scrollY > 0) active = sections[sections.length - 1];
   }
 
   navLinks.forEach((link, index) => {
@@ -126,6 +129,7 @@ if ('IntersectionObserver' in window) {
   window.addEventListener('scroll', updateScrollSpy, { passive: true });
 }
 window.addEventListener('resize', trackSections);
+window.addEventListener('hashchange', updateScrollSpy);
 trackSections();
 
 const tabList = document.querySelector('.dossier-tabs');
